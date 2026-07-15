@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi Lapangan (Field App)",
+  "description": "Mobile UI untuk Site Engineer, Mandor, dan Supervisor di lapangan konstruksi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
